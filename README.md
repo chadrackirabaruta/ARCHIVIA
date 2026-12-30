@@ -19,6 +19,12 @@ flowchart TD
   F --> H[Archivist review]
 ```
 
+## Interactive prototype
+
+[View the demo source](demo/index.html) · [Download the HTML demo](https://raw.githubusercontent.com/chadrackirabaruta/ARCHIVIA/main/demo/index.html)
+
+Download and open `demo/index.html` in a browser. It is a standalone HTML/CSS/JavaScript walkthrough using synthetic records, simulated OCR, evidence answers and role-based workflows. No installation, API key, database or live AI service is required. The simulation demonstrates intended behavior, not backend functionality or evaluated AI accuracy.
+
 ## Planned capabilities
 
 - **Ingestion and preservation:** register permitted files, retain originals, compute checksums and preserve collection hierarchy.
